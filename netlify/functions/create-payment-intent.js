@@ -23,7 +23,7 @@ exports.handler = async (event) => {
     const name = typeof body.name === 'string' ? body.name.trim() : '';
 
     const paymentIntent = await stripe.paymentIntents.create({
-      amount: 4700,
+      amount: 102700,
       currency: 'usd',
       automatic_payment_methods: { enabled: true },
       receipt_email: email || undefined,

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Remote AI Income Skills Training</title>
+<title>AI Business Builder System | Build AI Systems Businesses Need</title>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
@@ -684,8 +684,22 @@ video {
   font-size: 20px;
   font-weight: 700;
   color: var(--gray2);
-  text-decoration: line-through;
   line-height: 1.1;
+  position: relative;
+  display: inline-block;
+}
+.price-total-was::after {
+  content: "";
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  top: 50%;
+  height: 3px;
+  margin-top: -1.5px;
+  background: #ef4444;
+  border-radius: 2px;
+  transform: rotate(-15deg);
+  pointer-events: none;
 }
 .price-today-label {
   font-family: var(--font-h);
@@ -701,7 +715,7 @@ video {
   font-weight: 700;
   color: var(--white);
   line-height: 1;
-  letter-spacing: .02em;
+  letter-spacing: -.03em;
 }
 .price-today-num sup { font-size: 22px; vertical-align: super; }
 
@@ -1140,6 +1154,253 @@ video {
   align-items: center;
 }
 
+.trust-h2 span { color: var(--accent); }
+
+.roadmap-grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.roadmap-step {
+  position: relative;
+  background: var(--white);
+  border: 1px solid #e5e5e5;
+  border-top: 4px solid var(--accent);
+  border-radius: 8px;
+  padding: 26px 22px 24px;
+  text-align: left;
+  box-shadow: 0 10px 26px rgba(0,0,0,0.06);
+  transition: transform .15s, box-shadow .15s;
+}
+.roadmap-step:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(46,143,216,0.14); }
+.roadmap-step:not(:last-child)::after {
+  content: "\f054";
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  position: absolute;
+  right: -18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--accent);
+  font-size: 14px;
+  z-index: 2;
+}
+.roadmap-num {
+  font-family: var(--font-h);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.roadmap-step h3 {
+  font-family: var(--font-h);
+  font-size: 23px;
+  font-weight: 700;
+  color: var(--ink);
+  text-transform: uppercase;
+  letter-spacing: .02em;
+  line-height: 1.15;
+  margin-bottom: 10px;
+}
+.roadmap-step h3 i { color: var(--accent); font-size: 18px; margin-right: 4px; }
+.roadmap-step p { font-size: 14.5px; color: #555; line-height: 1.65; margin-bottom: 14px; }
+.roadmap-step ul { list-style: none; display: grid; gap: 7px; }
+.roadmap-step li { font-size: 13.5px; font-weight: 600; color: var(--ink); display: flex; gap: 8px; align-items: baseline; }
+.roadmap-step li i { color: var(--green); font-size: 12px; }
+
+.build-section {
+  background: var(--dark);
+  padding: clamp(44px, 6vw, 60px) clamp(18px, 4vw, 28px);
+  border-top: 5px solid var(--accent);
+  text-align: center;
+}
+.build-grid {
+  max-width: 1000px;
+  margin: 0 auto 44px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+.build-card {
+  background: linear-gradient(145deg, #242424 0%, #171717 100%);
+  border: 1px solid rgba(46,143,216,0.42);
+  border-radius: 10px;
+  padding: 26px 24px;
+  text-align: left;
+  box-shadow: 0 18px 34px rgba(0,0,0,0.28);
+  transition: transform .15s, filter .15s;
+}
+.build-card:hover { transform: translateY(-4px); filter: brightness(1.08); }
+.build-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(46,143,216,0.16);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  margin-bottom: 14px;
+}
+.build-card h3 {
+  font-family: var(--font-h);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  margin-bottom: 8px;
+}
+.build-card p { font-size: 14.5px; color: #aaa; line-height: 1.65; }
+.apply-h3 {
+  font-family: var(--font-h);
+  font-size: clamp(24px, 3.6vw, 32px);
+  font-weight: 700;
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  margin-bottom: 20px;
+}
+.apply-grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.apply-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  text-align: left;
+  background: rgba(46,143,216,0.08);
+  border: 1px solid rgba(46,143,216,0.24);
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+.apply-item > i { color: var(--accent); font-size: 17px; margin-top: 3px; width: 20px; text-align: center; flex-shrink: 0; }
+.apply-item strong {
+  display: block;
+  font-family: var(--font-h);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  margin-bottom: 2px;
+}
+.apply-item span { font-size: 13px; color: #aaa; line-height: 1.5; }
+.apply-note { margin: 16px auto 0; font-size: 11.5px; color: #777; }
+
+.compare-grid {
+  max-width: 900px;
+  margin: 0 auto 22px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  text-align: left;
+}
+.compare-col {
+  background: var(--offwhite);
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 24px 22px;
+}
+.compare-col.is-system {
+  background: var(--dark2);
+  border-color: rgba(46,143,216,0.5);
+  box-shadow: 0 16px 34px rgba(46,143,216,0.16);
+}
+.compare-col h3 {
+  font-family: var(--font-h);
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--ink);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  margin-bottom: 14px;
+}
+.compare-col.is-system h3 { color: var(--accent); }
+.compare-col ul { list-style: none; display: grid; gap: 10px; }
+.compare-col li { font-size: 14.5px; color: #555; display: flex; gap: 10px; align-items: baseline; line-height: 1.5; }
+.compare-col li i { color: #b0b0b0; font-size: 13px; width: 14px; flex-shrink: 0; }
+.compare-col.is-system li { color: #ddd; }
+.compare-col.is-system li i { color: var(--green); }
+.value-note {
+  max-width: 900px;
+  margin: 0 auto;
+  background: rgba(46,143,216,0.08);
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+  padding: 16px 20px;
+  font-size: 14px;
+  color: #444;
+  line-height: 1.7;
+  text-align: left;
+}
+.value-note strong { color: var(--ink); }
+
+.faq-list {
+  max-width: 800px;
+  margin: 26px auto 0;
+  display: grid;
+  gap: 10px;
+  text-align: left;
+}
+.faq-list details {
+  background: var(--white);
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  transition: border-color .15s, box-shadow .15s;
+}
+.faq-list details[open] { border-color: #bddcff; box-shadow: 0 8px 20px rgba(46,143,216,0.1); }
+.faq-list summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 16px 48px 16px 20px;
+  position: relative;
+  font-family: var(--font-h);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: .02em;
+  line-height: 1.35;
+}
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after {
+  content: "\f067";
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--accent);
+  font-size: 13px;
+}
+.faq-list details[open] summary::after { content: "\f068"; }
+.faq-list summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 8px; }
+.faq-list details p { padding: 0 20px 18px; font-size: 14.5px; color: #555; line-height: 1.7; }
+
+@media (max-width: 900px) {
+  .roadmap-grid { grid-template-columns: 1fr; max-width: 520px; gap: 26px; }
+  .roadmap-step:not(:last-child)::after { content: "\f078"; right: auto; left: 50%; top: auto; bottom: -22px; transform: translateX(-50%); }
+  .apply-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 680px) {
+  .build-section { max-width: 100vw; overflow-x: hidden; }
+  .build-grid,
+  .apply-grid,
+  .compare-grid { grid-template-columns: 1fr; }
+  .faq-list summary { font-size: 16px; padding-left: 16px; }
+  .faq-list details p { padding: 0 16px 16px; }
+}
+
 .checkout-modal {
   position: fixed;
   inset: 0;
@@ -1469,28 +1730,28 @@ video {
 <div class="page-shell">
 
 <header class="logo-bar">
-  <div class="logo-text">Remote AI <span>Income Skills</span></div>
+  <div class="logo-text">AI Business <span>Builder System</span></div>
 </header>
 
 <section class="s1">
-  <p class="s1-sub">Chatbot Agents + Voice AI Systems + Business Websites + AI Automations</p>
-  <span class="s1-sub-accent">Build Your First Sellable AI System — Then Learn How To Offer It To Businesses</span>
+  <p class="s1-sub">AI Voice Assistants + Chatbots + Business Websites + Automated Workflows</p>
+  <span class="s1-sub-accent">Learn The Skills &rarr; Build The Systems &rarr; Learn How To Sell The Solutions</span>
 
   <h1 class="s1-headline">
-    "Learn The AI Skills That Can Help You<br>
-    <span class="hl">Build A Remote Income</span><br>
-    From Home"
+    Build The AI Systems Businesses Need.<br>
+    <span class="hl">Learn How To Turn Those Skills</span><br>
+    Into Income.
   </h1>
 
   <p class="s1-copy">
-    Learn how to build chatbot agents, voice AI systems, business websites, automations, and client-ready AI services from home — without years of school, coding confusion, or a massive startup budget.
+    Learn how to build AI voice assistants, chatbots, business websites, and automated workflows, then package those skills into services you can offer businesses. Instead of a pile of random tutorials, you follow one structured path with step-by-step lessons and customizable templates.
   </p>
 
-  <div class="hero-proof-points" aria-label="What this training helps you learn">
-    <span><i class="fa-solid fa-robot" aria-hidden="true"></i> Build AI Agents</span>
-    <span><i class="fa-solid fa-phone-volume" aria-hidden="true"></i> Create Voice AI Systems</span>
+  <div class="hero-proof-points" aria-label="What you will learn to build">
+    <span><i class="fa-solid fa-phone-volume" aria-hidden="true"></i> Build Voice Assistants</span>
+    <span><i class="fa-solid fa-robot" aria-hidden="true"></i> Build AI Chatbots</span>
     <span><i class="fa-solid fa-globe" aria-hidden="true"></i> Build Business Websites</span>
-    <span><i class="fa-solid fa-dollar-sign" aria-hidden="true"></i> Package Monthly Offers</span>
+    <span><i class="fa-solid fa-handshake" aria-hidden="true"></i> Package Client Offers</span>
   </div>
 
   <div class="s1-frame">
@@ -1502,16 +1763,16 @@ video {
   </div>
 
   <div class="cta-limited-wrap">
-    <span class="cta-limited-tag"><i class="fa-solid fa-clock" aria-hidden="true"></i> Limited Time</span>
+    <span class="cta-limited-tag"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Instant Access</span>
     <a href="https://nexluma.pay.clickbank.net/?cbitems=DigitalBundle97" class="btn-accent">
       <i class="fa-solid fa-lock-open" aria-hidden="true"></i>
-      Start Learning For $47 Today
+      Get Access To The AI Business Builder System
     </a>
   </div>
-  <p class="price-limited-note"><strong>Limited Time Only:</strong> $47 complete course access is available today.</p>
+  <p class="price-limited-note"><strong>$1027 one-time payment.</strong> Training, templates, and business resources in one place.</p>
   <p class="btn-note">
     <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-    Secure Checkout &nbsp;&middot;&nbsp; Instant Digital Access &nbsp;&middot;&nbsp; Beginner Friendly Training
+    Secure Checkout &nbsp;&middot;&nbsp; Instant Digital Access &nbsp;&middot;&nbsp; Step-By-Step For Beginners
   </p>
 </section>
 
@@ -1528,21 +1789,167 @@ video {
   </div>
 </section>
 
+<section class="trust-section">
+  <div class="trust-inner">
+    <p class="trust-kicker">The Opportunity</p>
+    <h2 class="trust-h2">AI Is Already Part Of <span>How Business Gets Done</span></h2>
+    <p class="trust-sub">
+      Large companies are publicly building AI into customer service, sales, and day-to-day operations. Many smaller businesses are curious about the same capabilities but don't have the time or in-house skills to set them up. If you can build these systems and explain them clearly, you have something useful to offer.
+    </p>
+    <div class="logo-wall" aria-label="Examples of companies publicly using AI">
+      <div class="logo-tile"><span class="brand-logo-text">Google</span></div>
+      <div class="logo-tile"><span class="brand-logo-text apple">Apple</span></div>
+      <div class="logo-tile"><span class="brand-logo-text samsung">SAMSUNG</span></div>
+      <div class="logo-tile"><span class="brand-logo-text amazon">amazon</span></div>
+      <div class="logo-tile"><span class="brand-logo-text microsoft">Microsoft</span></div>
+      <div class="logo-tile"><span class="brand-logo-text meta">Meta</span></div>
+    </div>
+    <p class="logo-note">Public AI adoption examples only. These companies are not affiliated with, sponsoring, or endorsing this training.</p>
+  </div>
+</section>
+
+<section class="s3" id="why">
+  <p class="s3-kicker">Sound Familiar?</p>
+  <h2 class="s3-h2">You Know AI Matters. <span>You Just Don't Know Where To Start.</span></h2>
+  <p class="s3-sub">Most people who stall with AI are capable of learning it. They get stuck piecing together disconnected tutorials, with no clear path from watching to building to offering something a business would use.</p>
+
+  <div class="fail-grid">
+    <div class="fail-card">
+      <i class="fa-solid fa-question fail-card-icon" aria-hidden="true"></i>
+      <div class="fail-card-title">"Where Do I Start?"</div>
+      <div class="fail-card-desc">Too many tools, too many videos, and no clear order to follow.</div>
+    </div>
+
+    <div class="fail-card">
+      <i class="fa-solid fa-question fail-card-icon" aria-hidden="true"></i>
+      <div class="fail-card-title">"It Changes Too Fast"</div>
+      <div class="fail-card-desc">A new tool launches every week. Without the fundamentals, every update feels like starting over.</div>
+    </div>
+
+    <div class="fail-card">
+      <i class="fa-solid fa-question fail-card-icon" aria-hidden="true"></i>
+      <div class="fail-card-title">"What Would I Build?"</div>
+      <div class="fail-card-desc">You've seen impressive demos, but you can't picture a finished system a real business would actually use.</div>
+    </div>
+
+    <div class="fail-card">
+      <i class="fa-solid fa-question fail-card-icon" aria-hidden="true"></i>
+      <div class="fail-card-title">"How Is It A Service?"</div>
+      <div class="fail-card-desc">Knowing a tool isn't the same as knowing how to explain, price, and offer it.</div>
+    </div>
+
+    <div class="fail-card">
+      <i class="fa-solid fa-question fail-card-icon" aria-hidden="true"></i>
+      <div class="fail-card-title">"I Never Finish Courses"</div>
+      <div class="fail-card-desc">You've watched hours of video and had nothing to show at the end. Information without a build path doesn't stick.</div>
+    </div>
+  </div>
+
+  <div class="s3-solution">
+    The AI Business Builder System gives you <span>one clear path from learning to building to offering</span>, so you always know your next step.
+  </div>
+</section>
+
+<section class="trust-section alt" id="roadmap">
+  <div class="trust-inner">
+    <p class="trust-kicker">The AI Business Builder System</p>
+    <h2 class="trust-h2">One Clear Path: <span>Learn &rarr; Build &rarr; Offer</span></h2>
+    <p class="trust-sub">
+      You don't have to master every AI tool before you begin. The system combines step-by-step training, customizable templates, reusable prompts, and business resources, and it's organized so each stage prepares you for the next.
+    </p>
+
+    <div class="roadmap-grid">
+      <div class="roadmap-step">
+        <div class="roadmap-num">Step 01</div>
+        <h3><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Learn The Skills</h3>
+        <p>Follow practical lessons on chatbots, voice AI, websites, APIs, and automation. Each topic is explained in plain language and tied to how businesses actually use it.</p>
+        <ul>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Step-by-step tutorials</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Demonstrations of business uses</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Fundamentals that carry across tools</li>
+        </ul>
+      </div>
+
+      <div class="roadmap-step">
+        <div class="roadmap-num">Step 02</div>
+        <h3><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i> Build The Systems</h3>
+        <p>Use the walkthroughs and starting templates to build working demos: a chatbot, a voice assistant, a website, and an automated workflow. You never start from a blank screen.</p>
+        <ul>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Customizable starting templates</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Reusable prompts and resources</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Workflow templates you can adapt</li>
+        </ul>
+      </div>
+
+      <div class="roadmap-step">
+        <div class="roadmap-num">Step 03</div>
+        <h3><i class="fa-solid fa-handshake" aria-hidden="true"></i> Offer The Solutions</h3>
+        <p>Learn how to explain what you built to business owners, structure monthly service offers, and start client conversations with ready-to-use scripts.</p>
+        <ul>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Sales and outreach scripts</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Monthly pricing structures</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Plain-language client communication</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="build-section" id="build">
+  <p class="s3-kicker">What You Can Build</p>
+  <h2 class="s3-h2">Real Systems That Solve <span>Real Business Problems</span></h2>
+  <p class="s3-sub">Every module points toward something concrete: a system you can build, demo, and explain to a business owner.</p>
+
+  <div class="build-grid">
+    <div class="build-card">
+      <div class="build-icon"><i class="fa-solid fa-phone-volume" aria-hidden="true"></i></div>
+      <h3>AI Voice Assistants</h3>
+      <p>Build voice agents that answer calls, respond to common questions, qualify callers, and help book appointments, so fewer calls go to voicemail.</p>
+    </div>
+    <div class="build-card">
+      <div class="build-icon"><i class="fa-solid fa-robot" aria-hidden="true"></i></div>
+      <h3>AI Chatbots &amp; Lead Capture</h3>
+      <p>Create website chatbots that answer customer questions, collect contact details, and pass leads to the business, even when the team is unavailable.</p>
+    </div>
+    <div class="build-card">
+      <div class="build-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></div>
+      <h3>Business Websites</h3>
+      <p>Build modern websites that explain what a business does, build trust, and turn visitors into inquiries, starting from customizable templates instead of a blank page.</p>
+    </div>
+    <div class="build-card">
+      <div class="build-icon"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></div>
+      <h3>Automated Workflows</h3>
+      <p>Connect forms, chat, calendars, and follow-up tools so new leads get a fast response and repetitive admin tasks run on their own.</p>
+    </div>
+  </div>
+
+  <h3 class="apply-h3">Where These Skills Apply</h3>
+  <div class="apply-grid">
+    <div class="apply-item"><i class="fa-solid fa-tooth" aria-hidden="true"></i><div><strong>Dental &amp; Medical Offices</strong><span>Handle after-hours calls and appointment requests.</span></div></div>
+    <div class="apply-item"><i class="fa-solid fa-helmet-safety" aria-hidden="true"></i><div><strong>Contractors &amp; Home Services</strong><span>Capture quote requests while the crew is on a job.</span></div></div>
+    <div class="apply-item"><i class="fa-solid fa-utensils" aria-hidden="true"></i><div><strong>Restaurants &amp; Cafes</strong><span>Answer hours, menu, and reservation questions automatically.</span></div></div>
+    <div class="apply-item"><i class="fa-solid fa-house" aria-hidden="true"></i><div><strong>Real Estate</strong><span>Respond to property inquiries and qualify buyers quickly.</span></div></div>
+    <div class="apply-item"><i class="fa-solid fa-scissors" aria-hidden="true"></i><div><strong>Salons, Spas &amp; Fitness</strong><span>Automate bookings, reminders, and follow-ups.</span></div></div>
+    <div class="apply-item"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i><div><strong>Law &amp; Professional Services</strong><span>Collect intake details before the first consultation.</span></div></div>
+  </div>
+  <p class="apply-note">Illustrative examples of how these systems can be used. They are not client results.</p>
+</section>
+
 <section class="s2" id="bundle">
   <div class="s2-header">
-    <p class="s2-pre">Everything you need to start building real AI systems businesses can use...</p>
-    <h2 class="s2-h2">Build Skills. Create Systems. <span>Offer Services.</span></h2>
+    <p class="s2-pre">Everything included in the AI Business Builder System...</p>
+    <h2 class="s2-h2">Learn It. Build It. <span>Offer It.</span></h2>
     <p class="s2-body">
-      This bundle gives you a clear path to learn practical AI business skills from home. You’ll learn how to build <strong>chatbot agents, voice AI systems, business websites, automations, sales scripts, and monthly service offers</strong> so you can stop guessing and start building real solutions businesses understand.
+      Each part of the system moves you forward: first understanding how AI business systems work, then building your own, then explaining and offering them to businesses. You get <strong>step-by-step training, customizable templates, reusable resources, and client-ready scripts</strong>, all in one place.
     </p>
   </div>
 
   <div class="s2-inner">
     <div class="book-stack">
-      <div class="bundle-label"><i class="fa-solid fa-box-open" style="color:var(--accent);" aria-hidden="true"></i> Your Complete AI Skills Kit</div>
+      <div class="bundle-label"><i class="fa-solid fa-box-open" style="color:var(--accent);" aria-hidden="true"></i> The Complete AI Business Builder System</div>
       <div class="product-mockup">
         <span class="mockup-badge">AI Bundle</span>
-        <img class="product-mockup-image" src="ai-product-bundle.png" alt="AI skills training product bundle with guides, playbooks, templates, resources, and bonuses" loading="lazy" decoding="async">
+        <img class="product-mockup-image" src="ai-product-bundle.png" alt="AI Business Builder System bundle with training guides, playbooks, templates, resources, and bonuses" loading="lazy" decoding="async">
         <ul class="product-mockup-items">
           <li><i class="fa-solid fa-check" aria-hidden="true"></i> AI Business Starter Guide</li>
           <li><i class="fa-solid fa-check" aria-hidden="true"></i> Step-By-Step AI Skills Training</li>
@@ -1558,15 +1965,15 @@ video {
           <li><i class="fa-solid fa-star" aria-hidden="true"></i> BONUS: AI Tools Vault</li>
         </ul>
         <div class="cta-limited-wrap">
-          <span class="cta-limited-tag"><i class="fa-solid fa-clock" aria-hidden="true"></i> Limited Time</span>
+          <span class="cta-limited-tag"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Instant Access</span>
           <a href="https://nexluma.pay.clickbank.net/?cbitems=DigitalBundle97" class="btn-accent product-mockup-cta">
             <i class="fa-solid fa-lock-open" aria-hidden="true"></i>
-            Get Instant Access For $47
+            Unlock The Complete System
           </a>
         </div>
         <p class="btn-note">
           <i class="fa-solid fa-tag" aria-hidden="true"></i>
-          Instant access today for only $47.
+          $1027 one-time payment &nbsp;&middot;&nbsp; Instant digital access
         </p>
       </div>
     </div>
@@ -1577,106 +1984,106 @@ video {
         <li class="bundle-item">
           <div class="b-icon"><i class="fa-solid fa-robot" aria-hidden="true"></i></div>
           <div class="b-text">
-            <strong>How To Build AI Chatbot Agents</strong>
-            <span>Create assistants that answer customer questions, capture leads, automate conversations, and improve response times.</span>
+            <strong>Build AI Chatbots That Answer Questions &amp; Capture Leads</strong>
+            <span>Step-by-step training to build chatbots that answer customer questions, collect contact details, and hand off leads, so a business can respond even when its team is busy.</span>
           </div>
-          <div class="b-val">$97</div>
+          <div class="b-val">$1275</div>
         </li>
 
         <li class="bundle-item">
           <div class="b-icon"><i class="fa-solid fa-phone-volume" aria-hidden="true"></i></div>
           <div class="b-text">
-            <strong>How To Build Voice AI Agents</strong>
-            <span>Learn how businesses use voice AI systems to answer calls, qualify leads, schedule appointments, and automate support.</span>
+            <strong>Build Voice AI Assistants That Answer Calls</strong>
+            <span>Learn to set up voice agents that pick up calls, answer common questions, qualify callers, and help schedule appointments, so fewer calls go unanswered.</span>
           </div>
-          <div class="b-val">$97</div>
+          <div class="b-val">$1050</div>
         </li>
 
         <li class="bundle-item">
           <div class="b-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></div>
           <div class="b-text">
-            <strong>How To Build Websites For Businesses</strong>
-            <span>Create modern websites designed to attract customers, build trust, generate leads, and increase conversions.</span>
+            <strong>Build Business Websites That Turn Visitors Into Inquiries</strong>
+            <span>Create modern, trustworthy websites for businesses from customizable starting points. You spend less time on a blank screen and more time building something a client can use.</span>
           </div>
-          <div class="b-val">$97</div>
+          <div class="b-val">$925</div>
         </li>
 
         <li class="bundle-item">
           <div class="b-icon"><i class="fa-solid fa-plug" aria-hidden="true"></i></div>
           <div class="b-text">
-            <strong>APIs, AI Integrations & Automations</strong>
-            <span>Understand how different AI tools connect together to automate workflows and create useful business systems.</span>
+            <strong>Connect AI Tools Into Automated Workflows</strong>
+            <span>Understand how APIs and integrations link AI tools together, so you can automate repetitive tasks and build complete systems instead of isolated tools.</span>
             <ul class="b-sub-list">
               <li><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Connect forms, chat, calendars, and follow-up tools</li>
               <li><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Build simple automations small businesses understand</li>
             </ul>
           </div>
-          <div class="b-val">$67</div>
+          <div class="b-val">$775</div>
         </li>
 
         <li class="bundle-item">
           <div class="b-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
           <div class="b-text">
-            <strong>Monthly Pricing & Client Communication</strong>
-            <span>Learn how people structure monthly retainers and explain AI services clearly to business owners without sounding robotic.</span>
+            <strong>Package Your Skills Into Monthly Service Offers</strong>
+            <span>Learn how monthly retainers are structured, and how to explain AI services to business owners in plain, confident language without sounding robotic.</span>
           </div>
-          <div class="b-val">$67</div>
+          <div class="b-val">$625</div>
         </li>
 
         <li class="bundle-item">
           <div class="b-icon"><i class="fa-solid fa-comments-dollar" aria-hidden="true"></i></div>
           <div class="b-text">
-            <strong>Sales Scripts & Client Acquisition</strong>
-            <span>Use simple scripts to explain AI services, start conversations, and show business owners why the systems matter.</span>
+            <strong>Ready-To-Use Sales Scripts &amp; Client Outreach</strong>
+            <span>Use simple scripts to start conversations, explain what your system does, and show business owners why it matters to them, without pushy sales tactics.</span>
           </div>
-          <div class="b-val">$47</div>
+          <div class="b-val">$525</div>
         </li>
       </ul>
 
-      <div class="bonus-label"><i class="fa-solid fa-gift" aria-hidden="true"></i> PLUS — Free Bonuses Included</div>
+      <div class="bonus-label"><i class="fa-solid fa-gift" aria-hidden="true"></i> PLUS: Bonuses Included</div>
       <ul class="bundle-list">
         <li class="bundle-item is-bonus">
           <div class="b-icon"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></div>
           <div class="b-text">
-            <strong>BONUS #1 — AI Automation Workflow Templates</strong>
-            <span>Plug-and-play workflow ideas to save time, automate tasks, and help small businesses move faster.</span>
+            <strong>BONUS #1: AI Automation Workflow Templates</strong>
+            <span>Ready-made workflow templates you can customize, so you start from a working structure instead of figuring out every automation from scratch.</span>
           </div>
-          <div class="b-val">$97</div>
+          <div class="b-val">$300</div>
         </li>
 
         <li class="bundle-item is-bonus">
           <div class="b-icon"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></div>
           <div class="b-text">
-            <strong>BONUS #2 — AI Tools & Resources Vault</strong>
-            <span>A curated list of AI tools, resources, integrations, and platforms to help you build faster.</span>
+            <strong>BONUS #2: AI Tools &amp; Resources Vault</strong>
+            <span>A curated directory of AI tools, platforms, and integrations, so you spend less time researching and more time building.</span>
           </div>
-          <div class="b-val">$97</div>
+          <div class="b-val">$225</div>
         </li>
       </ul>
 
       <div class="price-row">
         <div class="price-row-left">
           <div class="price-total-label">Total Stacked Value</div>
-          <div class="price-total-was">$569</div>
+          <div class="price-total-was">$5700</div>
         </div>
         <div class="price-row-right">
-          <div class="limited-badge"><i class="fa-solid fa-clock" aria-hidden="true"></i> Limited Time Only</div>
-          <div class="price-today-label">Complete Course Today</div>
-          <div class="price-today-num"><sup>$</sup>47</div>
+          <div class="limited-badge"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> One-Time Payment</div>
+          <div class="price-today-label">Complete System Today</div>
+          <div class="price-today-num"><sup>$</sup>1027</div>
         </div>
       </div>
-      <p class="price-limited-note"><strong>Limited Time Only:</strong> the $47 course price may change after this offer window.</p>
+      <p class="price-limited-note"><strong>One payment of $1027</strong> covers the complete training, templates, and bonuses.</p>
 
       <div class="cta-limited-wrap">
-        <span class="cta-limited-tag"><i class="fa-solid fa-clock" aria-hidden="true"></i> Limited Time</span>
+        <span class="cta-limited-tag"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Instant Access</span>
         <a href="https://nexluma.pay.clickbank.net/?cbitems=DigitalBundle97" class="btn-accent">
           <i class="fa-solid fa-lock-open" aria-hidden="true"></i>
-          Yes — Give Me Instant Access
+          Unlock The Complete AI Business System
         </a>
       </div>
       <p class="btn-note">
         <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-        Complete course access today for only $47 &nbsp;&middot;&nbsp; Instant Digital Access &nbsp;&middot;&nbsp; One-Time Payment
+        $1027 One-Time Payment &nbsp;&middot;&nbsp; Instant Digital Access &nbsp;&middot;&nbsp; Secure Checkout
       </p>
       <p class="final-sale-note">
         <i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i>
@@ -1687,132 +2094,105 @@ video {
 </section>
 
 <div class="guarantee-strip">
-  <i class="fa-solid fa-shield-halved g-icon" aria-hidden="true"></i>
+  <i class="fa-solid fa-route g-icon" aria-hidden="true"></i>
   <div class="g-text">
-    <strong>Practical AI Skills Training</strong>
-    <span>Learn real systems businesses need: chatbots, voice AI, websites, automations, follow-up, and client communication.</span>
+    <strong>You Don't Have To Figure It Out Alone</strong>
+    <span>Step-by-step lessons, customizable templates, and reusable resources give you a starting point for every build.</span>
   </div>
 </div>
 
-<section class="trust-section alt">
+<section class="trust-section" id="value">
   <div class="trust-inner">
-    <p class="trust-kicker">Meet Kennedy</p>
-    <h2 class="trust-h2">Kennedy Took Action From Home</h2>
+    <p class="trust-kicker">Why The Investment Makes Sense</p>
+    <h2 class="trust-h2">What You're Really <span>Investing In</span></h2>
     <p class="trust-sub">
-      Here is Kennedy, a single mom who decided to take action instead of waiting for the perfect time. She wanted a realistic way to learn valuable work-from-home skills, and this training helped her understand how AI systems, automation, and business websites fit together. See what she had to say about learning AI skills from home.
+      You're not buying a pile of files. You're getting a structured path to practical skills that apply across industries, plus the resources to start building sooner.
     </p>
 
-    <div class="text-shot-grid single">
-      <div class="phone-shot">
-        <div class="phone-status"><span>T-Mobile LTE</span><span>8:12 AM</span><span class="status-icons"><i class="fa-solid fa-signal" aria-hidden="true"></i> 12%</span></div>
-        <div class="phone-head">
-          <div class="back-arrow">&#8249;</div>
-          <div class="phone-profile"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&crop=faces&w=240&q=85" alt="Illustrative profile photo for Kennedy"></div>
-          <div class="phone-person"><strong>Kennedy</strong><span>Active now</span></div>
-          <div class="phone-actions"><i class="fa-solid fa-phone" aria-hidden="true"></i><i class="fa-solid fa-video" aria-hidden="true"></i></div>
-        </div>
-        <div class="chat-tools"><i class="fa-solid fa-building-columns" aria-hidden="true"></i><i class="fa-regular fa-image" aria-hidden="true"></i><i class="fa-solid fa-dollar-sign" aria-hidden="true"></i><i class="fa-regular fa-clock" aria-hidden="true"></i></div>
-        <div class="chat-body">
-          <div class="chat-line"><div class="mini-profile"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&crop=faces&w=80&q=85" alt=""></div><div class="text-bubble in">I am so happy right now</div></div>
-          <div class="chat-line"><div class="mini-profile"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&crop=faces&w=80&q=85" alt=""></div><div class="text-bubble in">As a single mom I have been looking for a real work from home opportunity</div></div>
-          <div class="chat-line"><div class="mini-profile"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&crop=faces&w=80&q=85" alt=""></div><div class="text-bubble in">This training finally showed me how to build AI assistants for small businesses</div></div>
-          <div class="chat-line out"><div class="text-bubble out">That is amazing Kennedy</div></div>
-          <div class="chat-line out"><div class="text-bubble out">You took action and kept it simple</div></div>
-          <div class="chat-line"><div class="mini-profile"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&crop=faces&w=80&q=85" alt=""></div><div class="text-bubble in">I finally built my first AI demo and knew what to offer</div></div>
-          <div class="chat-line"><div class="mini-profile"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&crop=faces&w=80&q=85" alt=""></div><div class="text-bubble in">I cannot believe I actually understand how to explain this to local businesses now</div></div>
-          <div class="chat-line out"><div class="text-bubble out">Keep building the skill and keep helping businesses respond faster</div></div>
-          <div class="chat-line"><div class="mini-profile"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&crop=faces&w=80&q=85" alt=""></div><div class="text-bubble in">Thank you so much. This gave me the confidence to start building</div></div>
-        </div>
-        <div class="phone-input"><i class="fa-solid fa-plus-circle" aria-hidden="true"></i><i class="fa-solid fa-camera" aria-hidden="true"></i><i class="fa-regular fa-image" aria-hidden="true"></i><div class="fake-input">Aa</div><i class="fa-solid fa-face-smile" aria-hidden="true"></i></div>
+    <div class="compare-grid">
+      <div class="compare-col">
+        <h3>Piecing It Together Yourself</h3>
+        <ul>
+          <li><i class="fa-solid fa-xmark" aria-hidden="true"></i> Hunting through disconnected tutorials</li>
+          <li><i class="fa-solid fa-xmark" aria-hidden="true"></i> Guessing which tools actually matter</li>
+          <li><i class="fa-solid fa-xmark" aria-hidden="true"></i> Starting every project from a blank screen</li>
+          <li><i class="fa-solid fa-xmark" aria-hidden="true"></i> Learning the tech, but not how to offer it</li>
+          <li><i class="fa-solid fa-xmark" aria-hidden="true"></i> No clear order and no finish line</li>
+        </ul>
+      </div>
+      <div class="compare-col is-system">
+        <h3>The AI Business Builder System</h3>
+        <ul>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> One structured path: learn, build, offer</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Training focused on systems businesses use</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Customizable templates and reusable prompts</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Sales scripts, pricing, and client communication</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Skills that transfer across tools and industries</li>
+        </ul>
       </div>
     </div>
-    <p class="proof-disclaimer">
-      Testimonial shown as an example of student-style feedback. Results vary based on effort, implementation, market, and consistency. No income is guaranteed.
-    </p>
 
+    <div class="value-note">
+      <strong>How these skills can be applied:</strong> once you can build a chatbot, voice assistant, website, or automation, you can offer it as a one-time setup project, an ongoing monthly service, or both. This illustrates how the skills can be used. It is not a promise of income, and results depend on your effort, market, and offer.
+    </div>
   </div>
 </section>
 
-<section class="trust-section">
+<section class="trust-section alt" id="faq">
   <div class="trust-inner">
-    <p class="trust-kicker">Market Authority</p>
-    <h2 class="trust-h2">Major Businesses Are Already Using AI</h2>
-    <p class="trust-sub">
-      This training is built around a real market shift: companies are publicly adopting AI for customer service,
-      productivity, support, sales, operations, and knowledge work. These logos are market examples, not sponsors
-      or endorsements of this training.
-    </p>
-    <div class="logo-wall" aria-label="Examples of companies publicly using AI">
-      <div class="logo-tile"><span class="brand-logo-text">Google</span></div>
-      <div class="logo-tile"><span class="brand-logo-text apple">Apple</span></div>
-      <div class="logo-tile"><span class="brand-logo-text samsung">SAMSUNG</span></div>
-      <div class="logo-tile"><span class="brand-logo-text amazon">amazon</span></div>
-      <div class="logo-tile"><span class="brand-logo-text microsoft">Microsoft</span></div>
-      <div class="logo-tile"><span class="brand-logo-text meta">Meta</span></div>
+    <p class="trust-kicker">Questions &amp; Answers</p>
+    <h2 class="trust-h2">Before You <span>Get Started</span></h2>
+
+    <div class="faq-list">
+      <details>
+        <summary>I'm a complete beginner. Is this for me?</summary>
+        <p>Yes. The system is built as a progression: you learn a concept, follow a walkthrough, then build with a template. You don't need to know every AI tool before you start, but you should plan to put in real time and practice. It's a skill, and skills take work to build.</p>
+      </details>
+      <details>
+        <summary>Do I need coding experience?</summary>
+        <p>You don't need to be a developer to begin. Lessons walk through each build step by step, and templates give you a starting point. Some topics, like APIs and integrations, are more technical. Take those at your own pace and revisit them as often as you need.</p>
+      </details>
+      <details>
+        <summary>AI changes so fast. Won't this be outdated?</summary>
+        <p>Specific tools will keep evolving. The training focuses on how the pieces fit together: chat, voice, websites, and automations. Those fundamentals carry over when tools update, so you can adapt instead of starting over.</p>
+      </details>
+      <details>
+        <summary>Will I need to pay for other software?</summary>
+        <p>Likely, yes, depending on what you build. Some AI platforms offer free plans or trials, and others are paid. Your costs depend on which tools you choose and how much you use them. The AI Tools &amp; Resources Vault helps you compare options.</p>
+      </details>
+      <details>
+        <summary>I've bought courses before and never finished them. Why is this different?</summary>
+        <p>Most courses stop at information. This system is organized around building: every stage ends with something concrete, like a chatbot, a voice assistant, a website, or a workflow. You'll have work to show for your effort, not just notes.</p>
+      </details>
+      <details>
+        <summary>How do I access everything?</summary>
+        <p>After checkout you get instant digital access to the training, templates, and bonuses. You can work through it on your own schedule.</p>
+      </details>
+      <details>
+        <summary>Is income guaranteed?</summary>
+        <p>No. This is educational training. It teaches you skills and shows how they can be offered as services, but results depend on your effort, your market, your offer, and your consistency. No specific income or client outcome is promised.</p>
+      </details>
     </div>
-    <p class="logo-note">Public AI adoption examples only. These companies are not affiliated with, sponsoring, or endorsing this training.</p>
-  </div>
-</section>
-
-<section class="s3" id="why">
-  <p class="s3-kicker">The Skill Gap Is Growing</p>
-  <h2 class="s3-h2">Most People Are Watching AI Instead Of <span>Learning How To Use It</span></h2>
-  <p class="s3-sub">AI is moving fast. Businesses are automating calls, websites, follow-ups, and customer conversations. The people who learn how to build and explain these systems can position themselves ahead of the crowd.</p>
-
-  <div class="fail-grid">
-    <div class="fail-card">
-      <i class="fa-solid fa-xmark fail-card-icon" aria-hidden="true"></i>
-      <div class="fail-card-title">Fear Of Replacement</div>
-      <div class="fail-card-desc">They hear AI is taking jobs, but they do not know how to become the person using the technology instead of fearing it.</div>
-    </div>
-
-    <div class="fail-card">
-      <i class="fa-solid fa-xmark fail-card-icon" aria-hidden="true"></i>
-      <div class="fail-card-title">Do Not Understand AI</div>
-      <div class="fail-card-desc">They see new tools, headlines, and videos every day, but still cannot explain how AI systems actually help businesses.</div>
-    </div>
-
-    <div class="fail-card">
-      <i class="fa-solid fa-xmark fail-card-icon" aria-hidden="true"></i>
-      <div class="fail-card-title">No Future-Proof Skills</div>
-      <div class="fail-card-desc">They keep relying on old skills while businesses move toward automation, faster response, and AI-powered workflows.</div>
-    </div>
-
-    <div class="fail-card">
-      <i class="fa-solid fa-xmark fail-card-icon" aria-hidden="true"></i>
-      <div class="fail-card-title">Only Consume Content</div>
-      <div class="fail-card-desc">They scroll AI content for months, but never build chatbots, voice agents, websites, or automations they can show.</div>
-    </div>
-
-    <div class="fail-card">
-      <i class="fa-solid fa-xmark fail-card-icon" aria-hidden="true"></i>
-      <div class="fail-card-title">Wait Until It Is Obvious</div>
-      <div class="fail-card-desc">By the time everyone understands the opportunity, the people who started early may already have the skills, demos, and confidence.</div>
-    </div>
-  </div>
-
-  <div class="s3-solution">
-    This Training Helps You <span>Stop Watching From The Sidelines</span> And Start Building AI Systems You Can Actually Understand.
   </div>
 </section>
 
 <section class="s4" id="cta">
-  <p class="s4-kicker">Get Instant Access Today</p>
-  <h2 class="s4-h2">Start Building The<br><span>AI Skills</span><br>Businesses Already Need</h2>
-  <p class="s4-sub">Get the complete training bundle and learn how chatbot agents, voice AI, websites, automations, monthly pricing, and client communication fit together.</p>
-  <p class="s4-download"><i class="fa-solid fa-download" style="color:var(--accent);" aria-hidden="true"></i> &nbsp;Instant Digital Access — Start Learning Today</p>
-  <div class="s4-price-badge">Complete Course Access</div>
+  <p class="s4-kicker">Your Next Step</p>
+  <h2 class="s4-h2">Learn The Skills.<br><span>Build The Systems.</span><br>Offer The Solutions.</h2>
+  <p class="s4-sub">Get the complete AI Business Builder System: step-by-step training, customizable templates, and business resources for building AI voice assistants, chatbots, websites, and automations, and for learning how to offer them to businesses.</p>
+  <p class="s4-download"><i class="fa-solid fa-download" style="color:var(--accent);" aria-hidden="true"></i> &nbsp;Instant Digital Access. Start Learning Today.</p>
+  <div class="s4-price-badge">Complete System &middot; $1027</div>
   <div class="s4-cta-wrap">
     <div class="cta-limited-wrap">
-      <span class="cta-limited-tag"><i class="fa-solid fa-clock" aria-hidden="true"></i> Limited Time</span>
+      <span class="cta-limited-tag"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Instant Access</span>
       <a href="https://nexluma.pay.clickbank.net/?cbitems=DigitalBundle97" class="btn-accent">
         <i class="fa-solid fa-lock-open" aria-hidden="true"></i>
-        Get Instant Access For $47
+        Start Building Your AI Skills
       </a>
     </div>
     <p class="btn-note" style="color:#666;">
       <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-      Only $47 today &nbsp;&middot;&nbsp; Secure Checkout &nbsp;&middot;&nbsp; Instant Access &nbsp;&middot;&nbsp; Learn From Home
+      $1027 One-Time Payment &nbsp;&middot;&nbsp; Secure Checkout &nbsp;&middot;&nbsp; Instant Access &nbsp;&middot;&nbsp; Learn From Home
     </p>
     <p class="final-sale-note" style="color:#777;">
       <i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i>
@@ -1840,22 +2220,22 @@ video {
     <div class="checkout-form-wrap">
       <div class="checkout-kicker">Secure Access</div>
       <h3 id="checkoutTitle">Start Learning Today</h3>
-      <p class="checkout-copy">Get instant access to the complete AI skills bundle, bonuses, templates, and training resources.</p>
+      <p class="checkout-copy">Get instant access to the complete AI Business Builder System: training, templates, bonuses, and business resources.</p>
 
       <div class="checkout-layout">
         <div class="checkout-product-image">
-          <img src="ai-product-bundle.png" alt="AI skills training product bundle" loading="lazy" decoding="async">
+          <img src="ai-product-bundle.png" alt="AI Business Builder System bundle" loading="lazy" decoding="async">
         </div>
 
         <div class="checkout-side">
           <div class="checkout-summary" aria-label="Order summary">
             <div>
-              <strong>Remote AI Income Skills</strong>
-              <span>Complete course + bonuses</span>
+              <strong>AI Business Builder System</strong>
+              <span>Complete training, templates + bonuses</span>
             </div>
-            <div class="checkout-total">$47</div>
+            <div class="checkout-total">$1027</div>
           </div>
-          <p class="checkout-limited-note"><strong>Limited Time Only:</strong> complete course access is $47 today.</p>
+          <p class="checkout-limited-note"><strong>One-time payment:</strong> $1027 for the complete system.</p>
 
           <form class="checkout-form" id="access-form">
             <label>
@@ -1876,7 +2256,7 @@ video {
 
             <button class="btn-accent checkout-submit" id="submit-payment" type="submit">
               <i class="fa-solid fa-lock" aria-hidden="true"></i>
-              Pay $47 Now
+              Pay $1027 Now
             </button>
 
             <p class="checkout-secure">
@@ -2176,7 +2556,7 @@ video {
     } catch (error) {
       showPaymentMessage(error.message || 'Payment failed. Please try again.');
       submitButton.disabled = false;
-      submitButton.innerHTML = '<i class="fa-solid fa-lock" aria-hidden="true"></i> Pay $47 Now';
+      submitButton.innerHTML = '<i class="fa-solid fa-lock" aria-hidden="true"></i> Pay $1027 Now';
     }
   });
 
